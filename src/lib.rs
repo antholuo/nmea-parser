@@ -31,8 +31,9 @@ extern crate log;
 
 extern crate num_traits;
 
-#[macro_use]
 extern crate alloc;
+
+pub use alloc::format;
 
 use alloc::string::{String, ToString};
 use alloc::vec::Vec;
